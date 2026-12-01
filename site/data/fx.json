@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "status": "ok",
-  "asOf": "2026-11-27",
-  "previousDate": "2026-11-26",
+  "asOf": "2026-11-30",
+  "previousDate": "2026-11-27",
   "base": "EUR",
-  "checkedAt": "2026-11-30T14:34:22+00:00",
-  "lastSuccessfulAt": "2026-11-30T14:34:22+00:00",
+  "checkedAt": "2026-12-01T00:22:39+00:00",
+  "lastSuccessfulAt": "2026-12-01T00:22:39+00:00",
   "source": {
     "name": "欧洲央行 ECB",
     "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
@@ -74,46 +74,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-08-31",
-      "rates": {
-        "EUR": 1.0,
-        "USD": 1.1596,
-        "JPY": 185.22,
-        "GBP": 0.85648,
-        "CHF": 0.9376,
-        "AUD": 1.6191,
-        "CAD": 1.6102,
-        "CNY": 7.7922,
-        "HKD": 9.0888,
-        "INR": 110.361,
-        "KRW": 1586.37,
-        "MYR": 4.6685,
-        "NZD": 1.9599,
-        "SGD": 1.4758,
-        "THB": 38.458
-      }
-    },
-    {
-      "date": "2026-09-01",
-      "rates": {
-        "EUR": 1.0,
-        "USD": 1.159,
-        "JPY": 185.63,
-        "GBP": 0.85655,
-        "CHF": 0.9394,
-        "AUD": 1.623,
-        "CAD": 1.6096,
-        "CNY": 7.7911,
-        "HKD": 9.0877,
-        "INR": 110.0485,
-        "KRW": 1593.17,
-        "MYR": 4.6818,
-        "NZD": 1.9674,
-        "SGD": 1.4759,
-        "THB": 38.554
-      }
-    },
     {
       "date": "2026-09-02",
       "rates": {
@@ -1373,11 +1333,31 @@
         "SGD": 1.4132,
         "THB": 37.177
       }
+    },
+    {
+      "date": "2026-11-30",
+      "rates": {
+        "EUR": 1.0,
+        "USD": 1.0894,
+        "JPY": 173.91,
+        "GBP": 0.8349,
+        "CHF": 0.9153,
+        "AUD": 1.6479,
+        "CAD": 1.5554,
+        "CNY": 7.2472,
+        "HKD": 8.5326,
+        "INR": 100.5595,
+        "KRW": 1449.87,
+        "MYR": 4.4938,
+        "NZD": 2.007,
+        "SGD": 1.4071,
+        "THB": 36.925
+      }
     }
   ],
   "longHistory": {
     "status": "ok",
     "startDate": "2016-01-04",
-    "asOf": "2026-11-27"
+    "asOf": "2026-11-30"
   }
 }
