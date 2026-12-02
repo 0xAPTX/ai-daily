@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+  "checkedAt": "2026-12-02T16:08:54.524547+00:00",
   "markets": [
     {
       "id": "cn",
@@ -20,7 +20,7 @@
           "changePercent": 0.04861383063481384,
           "quotedAt": "2026-12-02T07:00:00+00:00",
           "exchange": "SHH",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -35,7 +35,7 @@
           "changePercent": -3.2727272727272716,
           "quotedAt": "2026-12-02T07:04:40+00:00",
           "exchange": "SHZ",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -50,7 +50,7 @@
           "changePercent": -3.8661806821140288,
           "quotedAt": "2026-12-02T07:04:03+00:00",
           "exchange": "SHZ",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -65,7 +65,7 @@
           "changePercent": -1.1387900355871894,
           "quotedAt": "2026-12-02T07:00:00+00:00",
           "exchange": "SHH",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -80,7 +80,7 @@
           "changePercent": -0.4111842105263164,
           "quotedAt": "2026-12-02T07:04:33+00:00",
           "exchange": "SHZ",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -95,7 +95,7 @@
           "changePercent": -0.8266414737836625,
           "quotedAt": "2026-12-02T07:00:00+00:00",
           "exchange": "SHH",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -110,7 +110,7 @@
           "changePercent": 0.330760749724357,
           "quotedAt": "2026-12-02T07:00:00+00:00",
           "exchange": "SHH",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -125,7 +125,7 @@
           "changePercent": 0.32679738562091387,
           "quotedAt": "2026-12-02T07:00:01+00:00",
           "exchange": "SHH",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -140,7 +140,7 @@
           "changePercent": 1.3966480446927276,
           "quotedAt": "2026-12-02T07:00:02+00:00",
           "exchange": "SHH",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -155,7 +155,7 @@
           "changePercent": -0.2600780234070288,
           "quotedAt": "2026-12-02T07:00:02+00:00",
           "exchange": "SHH",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -170,7 +170,7 @@
           "changePercent": -1.025100593983519,
           "quotedAt": "2026-12-02T07:00:01+00:00",
           "exchange": "SHH",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -185,7 +185,7 @@
           "changePercent": -0.16181229773462036,
           "quotedAt": "2026-12-02T07:00:02+00:00",
           "exchange": "SHH",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -200,7 +200,7 @@
           "changePercent": -1.0236724248240625,
           "quotedAt": "2026-12-02T07:00:02+00:00",
           "exchange": "SHH",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -215,7 +215,7 @@
           "changePercent": -0.5403241945167059,
           "quotedAt": "2026-12-02T07:00:00+00:00",
           "exchange": "SHH",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -230,7 +230,7 @@
           "changePercent": -0.7783783783783749,
           "quotedAt": "2026-12-02T07:04:15+00:00",
           "exchange": "SHZ",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -245,7 +245,7 @@
           "changePercent": -0.5732801595214276,
           "quotedAt": "2026-12-02T07:04:21+00:00",
           "exchange": "SHZ",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -260,7 +260,7 @@
           "changePercent": 2.973048068908035,
           "quotedAt": "2026-12-02T07:05:00+00:00",
           "exchange": "SHZ",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -275,7 +275,7 @@
           "changePercent": -0.7624964699237347,
           "quotedAt": "2026-12-02T07:00:02+00:00",
           "exchange": "SHH",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -290,7 +290,7 @@
           "changePercent": -0.8394963022186674,
           "quotedAt": "2026-12-02T07:04:57+00:00",
           "exchange": "SHZ",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -305,7 +305,7 @@
           "changePercent": 0.8320610687022834,
           "quotedAt": "2026-12-02T07:00:00+00:00",
           "exchange": "SHH",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         }
       ]
@@ -328,7 +328,7 @@
           "changePercent": -1.4285714285714235,
           "quotedAt": "2026-12-02T08:08:07+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -343,7 +343,7 @@
           "changePercent": -0.7441327990841295,
           "quotedAt": "2026-12-02T08:08:07+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -358,7 +358,7 @@
           "changePercent": 0.5291005291005124,
           "quotedAt": "2026-12-02T08:08:07+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -373,7 +373,7 @@
           "changePercent": -2.883865939204977,
           "quotedAt": "2026-12-02T08:08:07+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -388,7 +388,7 @@
           "changePercent": 0.6928406466512715,
           "quotedAt": "2026-12-02T08:08:06+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -403,7 +403,7 @@
           "changePercent": -1.8536585365853675,
           "quotedAt": "2026-12-02T08:08:07+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -418,7 +418,7 @@
           "changePercent": -1.2034008362513005,
           "quotedAt": "2026-12-02T08:08:07+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -433,7 +433,7 @@
           "changePercent": 1.6406249999999956,
           "quotedAt": "2026-12-02T08:08:07+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -448,7 +448,7 @@
           "changePercent": 1.6811279826464132,
           "quotedAt": "2026-12-02T08:08:07+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -463,7 +463,7 @@
           "changePercent": 1.5009380863039379,
           "quotedAt": "2026-12-02T08:08:07+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -478,7 +478,7 @@
           "changePercent": 0.8763388510223846,
           "quotedAt": "2026-12-02T08:08:07+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -493,7 +493,7 @@
           "changePercent": -6.928213689482465,
           "quotedAt": "2026-12-02T08:08:07+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -508,7 +508,7 @@
           "changePercent": 2.478972996901274,
           "quotedAt": "2026-12-02T08:08:07+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -523,7 +523,7 @@
           "changePercent": -0.5387205387205496,
           "quotedAt": "2026-12-02T08:08:07+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -538,7 +538,7 @@
           "changePercent": -0.216216216216214,
           "quotedAt": "2026-12-02T08:08:06+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -553,7 +553,7 @@
           "changePercent": -0.7006369426751591,
           "quotedAt": "2026-12-02T08:08:07+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -568,7 +568,7 @@
           "changePercent": -0.5597014925373234,
           "quotedAt": "2026-12-02T08:08:07+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -583,7 +583,7 @@
           "changePercent": 0.09680542110357404,
           "quotedAt": "2026-12-02T08:08:07+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -598,7 +598,7 @@
           "changePercent": -0.8403361344537785,
           "quotedAt": "2026-12-02T08:08:07+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -613,7 +613,7 @@
           "changePercent": -1.8228062738448458,
           "quotedAt": "2026-12-02T08:08:07+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         }
       ]
@@ -630,13 +630,13 @@
           "name": "苹果",
           "url": "https://finance.yahoo.com/quote/AAPL/",
           "currency": "USD",
-          "price": 351.19,
-          "previousClose": 354.0,
-          "change": -2.8100000000000023,
-          "changePercent": -0.7937853107344628,
-          "quotedAt": "2026-12-01T21:00:01+00:00",
+          "price": 351.015,
+          "previousClose": 351.19,
+          "change": -0.17500000000001137,
+          "changePercent": -0.049830576041465235,
+          "quotedAt": "2026-12-02T16:08:53+00:00",
           "exchange": "NMS",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -645,13 +645,13 @@
           "name": "微软",
           "url": "https://finance.yahoo.com/quote/MSFT/",
           "currency": "USD",
-          "price": 475.46,
-          "previousClose": 487.2,
-          "change": -11.740000000000009,
-          "changePercent": -2.4096880131362908,
-          "quotedAt": "2026-12-01T21:00:00+00:00",
+          "price": 471.92,
+          "previousClose": 475.46,
+          "change": -3.5399999999999636,
+          "changePercent": -0.7445421276237707,
+          "quotedAt": "2026-12-02T16:08:53+00:00",
           "exchange": "NMS",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -660,13 +660,13 @@
           "name": "英伟达",
           "url": "https://finance.yahoo.com/quote/NVDA/",
           "currency": "USD",
-          "price": 156.67,
-          "previousClose": 152.55,
-          "change": 4.119999999999976,
-          "changePercent": 2.7007538511963025,
-          "quotedAt": "2026-12-01T21:00:00+00:00",
+          "price": 151.37,
+          "previousClose": 156.42,
+          "change": -5.049999999999983,
+          "changePercent": -3.2284874057025847,
+          "quotedAt": "2026-12-02T16:08:54+00:00",
           "exchange": "NMS",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -675,13 +675,13 @@
           "name": "亚马逊",
           "url": "https://finance.yahoo.com/quote/AMZN/",
           "currency": "USD",
-          "price": 262.48,
-          "previousClose": 258.74,
-          "change": 3.740000000000009,
-          "changePercent": 1.4454664914586024,
-          "quotedAt": "2026-12-01T21:00:01+00:00",
+          "price": 262.96,
+          "previousClose": 262.48,
+          "change": 0.47999999999996135,
+          "changePercent": 0.18287107589147755,
+          "quotedAt": "2026-12-02T16:08:52+00:00",
           "exchange": "NMS",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -690,13 +690,13 @@
           "name": "Alphabet",
           "url": "https://finance.yahoo.com/quote/GOOGL/",
           "currency": "USD",
-          "price": 299.975,
-          "previousClose": 295.16,
-          "change": 4.814999999999998,
-          "changePercent": 1.6313186068573016,
-          "quotedAt": "2026-12-01T21:00:00+00:00",
+          "price": 293.42,
+          "previousClose": 299.975,
+          "change": -6.555000000000007,
+          "changePercent": -2.1851820985082093,
+          "quotedAt": "2026-12-02T16:08:54+00:00",
           "exchange": "NMS",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -705,13 +705,13 @@
           "name": "Meta",
           "url": "https://finance.yahoo.com/quote/META/",
           "currency": "USD",
-          "price": 647.97,
-          "previousClose": 633.47,
-          "change": 14.5,
-          "changePercent": 2.28897974647575,
-          "quotedAt": "2026-12-01T21:00:01+00:00",
+          "price": 640.93,
+          "previousClose": 647.97,
+          "change": -7.040000000000077,
+          "changePercent": -1.0864700526259097,
+          "quotedAt": "2026-12-02T16:08:46+00:00",
           "exchange": "NMS",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -720,13 +720,13 @@
           "name": "特斯拉",
           "url": "https://finance.yahoo.com/quote/TSLA/",
           "currency": "USD",
-          "price": 424.46,
-          "previousClose": 413.73,
-          "change": 10.729999999999961,
-          "changePercent": 2.5934788388562557,
-          "quotedAt": "2026-12-01T21:00:00+00:00",
+          "price": 423.13,
+          "previousClose": 424.46,
+          "change": -1.329999999999984,
+          "changePercent": -0.3133393017009767,
+          "quotedAt": "2026-12-02T16:08:50+00:00",
           "exchange": "NMS",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -735,13 +735,13 @@
           "name": "超微半导体",
           "url": "https://finance.yahoo.com/quote/AMD/",
           "currency": "USD",
-          "price": 463.7,
-          "previousClose": 427.78,
-          "change": 35.920000000000016,
-          "changePercent": 8.39683949693768,
-          "quotedAt": "2026-12-01T21:00:00+00:00",
+          "price": 459.695,
+          "previousClose": 463.7,
+          "change": -4.0049999999999955,
+          "changePercent": -0.8637049816691778,
+          "quotedAt": "2026-12-02T16:08:54+00:00",
           "exchange": "NMS",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -750,13 +750,13 @@
           "name": "博通",
           "url": "https://finance.yahoo.com/quote/AVGO/",
           "currency": "USD",
-          "price": 341.86,
-          "previousClose": 324.3,
-          "change": 17.560000000000002,
-          "changePercent": 5.4147394387912495,
-          "quotedAt": "2026-12-01T21:00:01+00:00",
+          "price": 338.81,
+          "previousClose": 341.86,
+          "change": -3.0500000000000114,
+          "changePercent": -0.8921780845960403,
+          "quotedAt": "2026-12-02T16:08:53+00:00",
           "exchange": "NMS",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -765,13 +765,13 @@
           "name": "甲骨文",
           "url": "https://finance.yahoo.com/quote/ORCL/",
           "currency": "USD",
-          "price": 109.23,
-          "previousClose": 110.44,
-          "change": -1.2099999999999937,
-          "changePercent": -1.0956175298804771,
-          "quotedAt": "2026-12-01T21:03:56+00:00",
+          "price": 107.39,
+          "previousClose": 109.23,
+          "change": -1.8400000000000034,
+          "changePercent": -1.6845189050627152,
+          "quotedAt": "2026-12-02T16:08:54+00:00",
           "exchange": "NYQ",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -780,13 +780,13 @@
           "name": "台积电 ADR",
           "url": "https://finance.yahoo.com/quote/TSM/",
           "currency": "USD",
-          "price": 378.32,
-          "previousClose": 365.37,
-          "change": 12.949999999999989,
-          "changePercent": 3.5443523004077937,
-          "quotedAt": "2026-12-01T21:00:02+00:00",
+          "price": 370.57,
+          "previousClose": 378.32,
+          "change": -7.75,
+          "changePercent": -2.0485303446817538,
+          "quotedAt": "2026-12-02T16:08:53+00:00",
           "exchange": "NYQ",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -795,13 +795,13 @@
           "name": "奈飞",
           "url": "https://finance.yahoo.com/quote/NFLX/",
           "currency": "USD",
-          "price": 61.02,
-          "previousClose": 61.58,
-          "change": -0.5599999999999952,
-          "changePercent": -0.9093861643390655,
-          "quotedAt": "2026-12-01T21:00:01+00:00",
+          "price": 60.199,
+          "previousClose": 61.02,
+          "change": -0.8210000000000051,
+          "changePercent": -1.3454605047525492,
+          "quotedAt": "2026-12-02T16:08:54+00:00",
           "exchange": "NMS",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -810,13 +810,13 @@
           "name": "Adobe",
           "url": "https://finance.yahoo.com/quote/ADBE/",
           "currency": "USD",
-          "price": 223.14,
-          "previousClose": 226.43,
-          "change": -3.2900000000000205,
-          "changePercent": -1.4529876783111906,
-          "quotedAt": "2026-12-01T21:00:01+00:00",
+          "price": 222.02,
+          "previousClose": 223.14,
+          "change": -1.1199999999999761,
+          "changePercent": -0.5019270413193389,
+          "quotedAt": "2026-12-02T16:08:54+00:00",
           "exchange": "NMS",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -825,13 +825,13 @@
           "name": "Salesforce",
           "url": "https://finance.yahoo.com/quote/CRM/",
           "currency": "USD",
-          "price": 194.49,
-          "previousClose": 193.56,
-          "change": 0.9300000000000068,
-          "changePercent": 0.48047117172969056,
-          "quotedAt": "2026-12-01T21:00:02+00:00",
+          "price": 193.878,
+          "previousClose": 194.49,
+          "change": -0.6120000000000232,
+          "changePercent": -0.3146691346598951,
+          "quotedAt": "2026-12-02T16:08:52+00:00",
           "exchange": "NYQ",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -840,13 +840,13 @@
           "name": "Palantir",
           "url": "https://finance.yahoo.com/quote/PLTR/",
           "currency": "USD",
-          "price": 180.55,
-          "previousClose": 168.39,
-          "change": 12.160000000000025,
-          "changePercent": 7.22133143298298,
-          "quotedAt": "2026-12-01T21:00:00+00:00",
+          "price": 182.105,
+          "previousClose": 180.55,
+          "change": 1.5549999999999784,
+          "changePercent": 0.8612572694544296,
+          "quotedAt": "2026-12-02T16:08:52+00:00",
           "exchange": "NMS",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -855,13 +855,13 @@
           "name": "英特尔",
           "url": "https://finance.yahoo.com/quote/INTC/",
           "currency": "USD",
-          "price": 62.54,
-          "previousClose": 59.2,
-          "change": 3.3399999999999963,
-          "changePercent": 5.6418918918918814,
-          "quotedAt": "2026-12-01T21:00:00+00:00",
+          "price": 59.755,
+          "previousClose": 62.54,
+          "change": -2.7849999999999966,
+          "changePercent": -4.4531499840102295,
+          "quotedAt": "2026-12-02T16:08:54+00:00",
           "exchange": "NMS",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -870,13 +870,13 @@
           "name": "高通",
           "url": "https://finance.yahoo.com/quote/QCOM/",
           "currency": "USD",
-          "price": 170.67,
-          "previousClose": 170.73,
-          "change": -0.060000000000002274,
-          "changePercent": -0.035143208574939244,
-          "quotedAt": "2026-12-01T21:00:00+00:00",
+          "price": 167.465,
+          "previousClose": 170.67,
+          "change": -3.204999999999984,
+          "changePercent": -1.877893009902143,
+          "quotedAt": "2026-12-02T16:08:53+00:00",
           "exchange": "NMS",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -885,13 +885,13 @@
           "name": "摩根大通",
           "url": "https://finance.yahoo.com/quote/JPM/",
           "currency": "USD",
-          "price": 324.11,
-          "previousClose": 322.31,
-          "change": 1.8000000000000114,
-          "changePercent": 0.5584685551177415,
-          "quotedAt": "2026-12-01T21:00:02+00:00",
+          "price": 327.48,
+          "previousClose": 324.11,
+          "change": 3.3700000000000045,
+          "changePercent": 1.0397704483045889,
+          "quotedAt": "2026-12-02T16:08:47+00:00",
           "exchange": "NYQ",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -900,13 +900,13 @@
           "name": "Visa",
           "url": "https://finance.yahoo.com/quote/V/",
           "currency": "USD",
-          "price": 424.97,
-          "previousClose": 428.75,
-          "change": -3.7799999999999727,
-          "changePercent": -0.8816326530612151,
-          "quotedAt": "2026-12-01T21:00:03+00:00",
+          "price": 432.27,
+          "previousClose": 424.97,
+          "change": 7.2999999999999545,
+          "changePercent": 1.7177683130573884,
+          "quotedAt": "2026-12-02T16:08:29+00:00",
           "exchange": "NYQ",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -915,13 +915,13 @@
           "name": "沃尔玛",
           "url": "https://finance.yahoo.com/quote/WMT/",
           "currency": "USD",
-          "price": 127.35,
-          "previousClose": 130.03,
-          "change": -2.680000000000007,
-          "changePercent": -2.0610628316542368,
-          "quotedAt": "2026-12-01T21:00:00+00:00",
+          "price": 127.829,
+          "previousClose": 127.35,
+          "change": 0.4789999999999992,
+          "changePercent": 0.3761287789556311,
+          "quotedAt": "2026-12-02T16:08:54+00:00",
           "exchange": "NMS",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         }
       ]
@@ -944,7 +944,7 @@
           "changePercent": 1.1904761904761862,
           "quotedAt": "2026-12-02T06:30:18+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -959,7 +959,7 @@
           "changePercent": 2.4603174603174516,
           "quotedAt": "2026-12-02T06:30:20+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -974,7 +974,7 @@
           "changePercent": -2.3214285714285743,
           "quotedAt": "2026-12-02T06:30:19+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -989,7 +989,7 @@
           "changePercent": 0.9720534629404698,
           "quotedAt": "2026-12-02T06:30:23+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -1004,7 +1004,7 @@
           "changePercent": -0.9302325581395321,
           "quotedAt": "2026-12-02T06:30:17+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -1019,7 +1019,7 @@
           "changePercent": -0.5065856129685908,
           "quotedAt": "2026-12-02T06:30:05+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -1034,7 +1034,7 @@
           "changePercent": -2.0408163265306145,
           "quotedAt": "2026-12-02T06:30:30+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -1049,7 +1049,7 @@
           "changePercent": -1.1992005329780175,
           "quotedAt": "2026-12-02T06:30:29+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -1064,7 +1064,7 @@
           "changePercent": 0.0,
           "quotedAt": "2026-12-02T06:30:19+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -1079,7 +1079,7 @@
           "changePercent": -0.7662835249042099,
           "quotedAt": "2026-12-02T06:30:08+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -1094,7 +1094,7 @@
           "changePercent": 0.38461538461538325,
           "quotedAt": "2026-12-02T06:30:25+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -1109,7 +1109,7 @@
           "changePercent": 0.0,
           "quotedAt": "2026-12-02T06:30:18+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -1124,7 +1124,7 @@
           "changePercent": -2.1074815595363505,
           "quotedAt": "2026-12-02T06:30:03+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -1139,7 +1139,7 @@
           "changePercent": -1.3333333333333308,
           "quotedAt": "2026-12-02T06:30:16+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -1154,7 +1154,7 @@
           "changePercent": 0.8708272859216271,
           "quotedAt": "2026-12-02T06:30:11+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -1169,7 +1169,7 @@
           "changePercent": 0.4123711340206171,
           "quotedAt": "2026-12-02T06:30:15+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -1184,7 +1184,7 @@
           "changePercent": 1.5250544662309462,
           "quotedAt": "2026-12-02T06:30:10+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -1199,7 +1199,7 @@
           "changePercent": 1.1290322580645107,
           "quotedAt": "2026-12-02T06:30:15+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -1214,7 +1214,7 @@
           "changePercent": 1.1467889908256979,
           "quotedAt": "2026-12-02T06:30:22+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         },
         {
@@ -1229,7 +1229,7 @@
           "changePercent": -0.24772914946324942,
           "quotedAt": "2026-12-02T06:30:08+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-02T09:26:58.806433+00:00",
+          "checkedAt": "2026-12-02T16:08:54.524547+00:00",
           "status": "ok"
         }
       ]
