@@ -1,0 +1,54 @@
+name: Send US stock quotes to Feishu
+
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: us-stock-feishu-alerts
+  cancel-in-progress: false
+
+jobs:
+  send-quotes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Check stock alerts configuration
+        id: config
+        env:
+          APCA_API_KEY_ID: ${{ secrets.APCA_API_KEY_ID }}
+          APCA_API_SECRET_KEY: ${{ secrets.APCA_API_SECRET_KEY }}
+          FEISHU_STOCK_WEBHOOK: ${{ secrets.FEISHU_STOCK_WEBHOOK }}
+        run: |
+          if [[ -z "$APCA_API_KEY_ID" || -z "$APCA_API_SECRET_KEY" || -z "$FEISHU_STOCK_WEBHOOK" ]]; then
+            if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+              echo '::error::Add APCA_API_KEY_ID, APCA_API_SECRET_KEY and FEISHU_STOCK_WEBHOOK to Actions secrets.'
+              exit 1
+            fi
+            echo 'Stock alerts are waiting for Alpaca and Feishu credentials.'
+            exit 0
+          fi
+          echo 'ready=true' >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v6
+        if: steps.config.outputs.ready == 'true'
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        if: steps.config.outputs.ready == 'true'
+        with:
+          python-version: '3.12'
+      - name: Send prices to Feishu
+        if: steps.config.outputs.ready == 'true'
+        env:
+          STOCK_SYMBOLS: ${{ vars.STOCK_SYMBOLS }}
+          ALPACA_DAY_FEED: ${{ vars.ALPACA_DAY_FEED }}
+          ALPACA_OVERNIGHT_FEED: ${{ vars.ALPACA_OVERNIGHT_FEED }}
+          APCA_API_KEY_ID: ${{ secrets.APCA_API_KEY_ID }}
+          APCA_API_SECRET_KEY: ${{ secrets.APCA_API_SECRET_KEY }}
+          FEISHU_STOCK_WEBHOOK: ${{ secrets.FEISHU_STOCK_WEBHOOK }}
+          FEISHU_BOT_SIGNING_SECRET: ${{ secrets.FEISHU_BOT_SIGNING_SECRET }}
+        run: python scripts/report_us_quotes.py --send
