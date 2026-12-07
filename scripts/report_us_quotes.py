@@ -71,14 +71,13 @@ def fetch_trades(symbols, feed, credentials):
         raise RuntimeError(f'Alpaca is unavailable for feed {feed}') from None
 
 
-def build_report(now, trades, symbols, feed):
-    rows = []
+def quote_rows(now, trades, symbols):
     for symbol in symbols:
         name = STOCK_NAMES.get(symbol)
         label = f'{symbol} {name}' if name else symbol
         trade = trades.get(symbol)
         if trade is None:
-            rows.append(f'{label} · 暂无成交数据')
+            yield label, None, '暂无成交数据'
             continue
 
         try:
@@ -90,23 +89,66 @@ def build_report(now, trades, symbols, feed):
             if timestamp.tzinfo is None or timestamp > now or not price.is_finite() or price <= 0:
                 raise ValueError('Invalid trade price or timestamp')
         except (AttributeError, InvalidOperation, KeyError, TypeError, ValueError):
-            rows.append(f'{label} · 成交数据异常')
+            yield label, None, '成交数据异常'
             continue
 
         session = SESSION_LABELS[session_at(timestamp)]
         observed = timestamp.astimezone(BEIJING).strftime('%m-%d %H:%M:%S')
         stale = ' · 超过 30 分钟未更新' if now - timestamp > timedelta(minutes=30) else ''
-        rows.append(f'{label} · ${price:,.2f} · {session} · {observed}{stale}')
+        yield label, f'${price:,.2f}', f'{session} · {observed}{stale}'
 
+
+def build_report(now, trades, symbols, feed):
+    rows = [
+        ' · '.join(part for part in (label, price, detail) if part is not None)
+        for label, price, detail in quote_rows(now, trades, symbols)
+    ]
     checked_at = now.astimezone(BEIJING).strftime('%m-%d %H:%M')
     return '\n'.join([f'美股行情｜{checked_at} 北京时间', *rows, FEED_LABELS[feed]])
 
 
-def send_to_feishu(text, webhook, signing_secret):
+def build_card(now, trades, symbols, feed):
+    checked_at = now.astimezone(BEIJING).strftime('%m-%d %H:%M')
+    table = {
+        'tag': 'table',
+        'row_height': 'auto',
+        'page_size': 10,
+        'header_style': {'bold': True, 'background_style': 'grey'},
+        'columns': [
+            {'name': 'stock', 'display_name': '股票', 'data_type': 'text', 'width': '30%'},
+            {'name': 'price', 'display_name': '成交价', 'data_type': 'lark_md', 'width': '21%'},
+            {'name': 'detail', 'display_name': '时段与成交时间', 'data_type': 'text', 'width': '49%'},
+        ],
+        'rows': [
+            {'stock': label, 'price': f'**{price}**' if price else '—', 'detail': detail}
+            for label, price, detail in quote_rows(now, trades, symbols)
+        ],
+    }
+    return {
+        'schema': '2.0',
+        'config': {'summary': {'content': f'美股行情 · {checked_at}'}},
+        'header': {
+            'template': 'purple',
+            'title': {'tag': 'plain_text', 'content': '📊 美股行情'},
+            'subtitle': {'tag': 'plain_text', 'content': f'{checked_at} 北京时间'},
+        },
+        'body': {
+            'padding': '12px',
+            'vertical_spacing': '8px',
+            'elements': [
+                table,
+                {'tag': 'hr'},
+                {'tag': 'markdown', 'text_size': 'notation', 'content': f"<font color='grey'>{FEED_LABELS[feed]}</font>"},
+            ],
+        },
+    }
+
+
+def send_to_feishu(card, webhook, signing_secret):
     if not re.fullmatch(r'https://open\.feishu\.cn/open-apis/bot/v2/hook/[A-Za-z0-9-]+', webhook or ''):
         raise ValueError('Configure FEISHU_STOCK_WEBHOOK with a Feishu custom bot URL')
 
-    payload = {'msg_type': 'text', 'content': {'text': text}}
+    payload = {'msg_type': 'interactive', 'card': card}
     if signing_secret:
         timestamp = str(int(datetime.now(timezone.utc).timestamp()))
         signing_key = f'{timestamp}\n{signing_secret}'.encode('utf-8')
@@ -155,12 +197,13 @@ def main():
         raise ValueError('Configure APCA_API_KEY_ID and APCA_API_SECRET_KEY')
 
     trades = fetch_trades(symbols, feed, credentials)
-    report = build_report(datetime.now(timezone.utc), trades, symbols, feed)
+    checked_at = datetime.now(timezone.utc)
     if args.send:
-        send_to_feishu(report, os.getenv('FEISHU_STOCK_WEBHOOK'), os.getenv('FEISHU_BOT_SIGNING_SECRET'))
-        print(f'Feishu accepted a report for {len(symbols)} symbols')
+        card = build_card(checked_at, trades, symbols, feed)
+        send_to_feishu(card, os.getenv('FEISHU_STOCK_WEBHOOK'), os.getenv('FEISHU_BOT_SIGNING_SECRET'))
+        print(f'Feishu accepted a card for {len(symbols)} symbols')
     else:
-        print(report)
+        print(build_report(checked_at, trades, symbols, feed))
 
 
 if __name__ == '__main__':
