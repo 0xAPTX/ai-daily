@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "status": "ok",
-  "asOf": "2026-12-10",
-  "previousDate": "2026-12-09",
+  "asOf": "2026-12-11",
+  "previousDate": "2026-12-10",
   "base": "EUR",
-  "checkedAt": "2026-12-11T11:44:14+00:00",
-  "lastSuccessfulAt": "2026-12-11T11:44:14+00:00",
+  "checkedAt": "2026-12-11T20:56:40+00:00",
+  "lastSuccessfulAt": "2026-12-11T20:56:40+00:00",
   "source": {
     "name": "欧洲央行 ECB",
     "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
@@ -1353,11 +1353,31 @@
         "SGD": 1.4035,
         "THB": 36.766
       }
+    },
+    {
+      "date": "2026-12-11",
+      "rates": {
+        "EUR": 1.0,
+        "USD": 1.082,
+        "JPY": 174.42,
+        "GBP": 0.83505,
+        "CHF": 0.9297,
+        "AUD": 1.6561,
+        "CAD": 1.5524,
+        "CNY": 7.2284,
+        "HKD": 8.4751,
+        "INR": 100.004,
+        "KRW": 1434.19,
+        "MYR": 4.5152,
+        "NZD": 2.0065,
+        "SGD": 1.4024,
+        "THB": 36.745
+      }
     }
   ],
   "longHistory": {
     "status": "ok",
     "startDate": "2016-01-04",
-    "asOf": "2026-12-10"
+    "asOf": "2026-12-11"
   }
 }
