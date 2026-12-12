@@ -78,9 +78,16 @@ X 官方 API 适配器已准备，需要配置凭证、关注账号及预算，�
 | 汇率检查与发布 | 每半小时，第 17、47 分钟 | 已启用 | ECB 官方参考价，无 API 密钥 |
 | 中文标题与摘要 | 定时/手动任务及相关脚本或信源变更时 | 已启用，增量处理 | 公开标准 runner 运行开源模型，无模型 API Key |
 | X 关注名单同步 | 每天 07:43、19:43（每 12 小时） | 流程已准备，**未启用** | 需要 `X_BEARER_TOKEN` 和批准预算 |
+| [中文 X 涨粉榜](https://aptx.dev/rank/) | 每小时新闻任务中检查 | 已启用 | wqu.guru 公开 API，免密钥 |
 | X 热帖检测 | 每小时新闻任务中检查 | **未启用** | 需要独立启用开关；与关注同步共用预算 |
 
 GitHub 运行任务与 X 提供数据是两件事。当前 `followingSync.enabled: false`、`enabled: false`、`monthlyBudgetUsd: 0`，不会调用 X 付费接口。以后仅同步关注时，可只启用 `followingSync.enabled`，热帖检测继续关闭；配置步骤与官方价格见 [X 接入说明](docs/x-setup.md)。GitHub 自动运行不需要此聊天保持打开。
+
+## 中文 X 涨粉榜
+
+[涨粉榜](https://aptx.dev/rank/) 使用 [wqu.guru 公开榜单接口](https://wqu.guru/api/public/rank) 的 `rise` 数据。原榜标注来源为 Tutti。按 UTC 最近 7 天净增降序排列，收录净增至少 1,000 且期末粉丝数低于 100 万的账号。按期末粉丝量分档，搜索保留当前档位和排序下的名次。标有 ≈ 的数据按日榜加总，可能高估净增。只展示统计期内的摘要。
+
+运行 `python scripts/collect_rank.py` 可单独刷新 `site/data/rank.json`。现有新闻任务通过 `collect_x.py` 同步榜单，无需启用付费 X 热帖采集。上游每日更新，接口异常、空榜或日期倒退时保留上次快照。页面读取站内快照，头像从 wqu.guru 按需加载。
 
 ## 更新与部署
 

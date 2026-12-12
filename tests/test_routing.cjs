@@ -35,7 +35,7 @@ test('GitHub Pages keeps existing hash links and real static entrypoints exist',
   const {routes}=boot('https://0xaptx.github.io/ai-daily/#/news?topic=ai');
   assert.equal(routes.href('fx'),'#/fx');
   assert.equal(routes.current().params.get('topic'),'ai');
-  for(const name of ['fx','news','tools','article','daily','sources']){
+  for(const name of ['fx','news','tools','article','daily','rank','sources']){
     const html=fs.readFileSync('site/'+name+'/index.html','utf8');
     assert.match(html,/base.href="\.\.\/"/);
     assert.match(html,/routing.js\?v=/);

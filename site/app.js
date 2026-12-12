@@ -141,7 +141,7 @@ function renderNews({home=false}={}){
   }
   const jumps=!timeline&&topic!=='all'?`<nav class="module-jumps" aria-label="模块导航"><button data-module-jump="latest">最新</button>${sectionDefinitions(topic).map(def=>`<button data-module-jump="${e(def.id)}">${e(def.title)}</button>`).join('')}</nav>`:'';
   const coverage=topic==='conflict'?'<p class="board-coverage">联合国机构通报与媒体报道分别标注来源。综合新闻源按冲突关键词筛选；报道和当事方说法不代表本站独立核实，事件进展请结合多个来源与发布时间阅读。</p>':topic==='hk'?'<p class="board-coverage">港交所模块收录交易所新闻稿及市场通告；上市公司信息来自已接入媒体，暂未覆盖全部披露易公告。</p>':topic==='stocks'?'<p class="board-coverage">公司公告、政策与媒体报道分区展示；部分原文可能需要订阅。</p>':'';
-  return `<div class="modular-page">${heading(title,intro,'<button class="quiet-button" id="refresh-data">↻ 刷新数据</button>')}${kpis}${topicTabs(topic)}${controls}${filterNote}${notes}${jumps}${content}${coverage}<div class="board-footer"><a href="#/stocks">查看四地股票价格 →</a><a href="#/fx">查看主流币种汇率 →</a><a href="#/daily">阅读昨日资讯报 →</a><a href="#/sources">查看全部信源与状态 →</a><a href="#/about">收录与摘要规则 →</a></div></div>`;
+  return `<div class="modular-page">${heading(title,intro,'<button class="quiet-button" id="refresh-data">↻ 刷新数据</button>')}${kpis}${topicTabs(topic)}${controls}${filterNote}${notes}${jumps}${content}${coverage}<div class="board-footer"><a href="#/rank">查看 X 涨粉榜 →</a><a href="#/stocks">查看四地股票价格 →</a><a href="#/fx">查看主流币种汇率 →</a><a href="#/daily">阅读昨日资讯报 →</a><a href="#/sources">查看全部信源与状态 →</a><a href="#/about">收录与摘要规则 →</a></div></div>`;
 }
 
 function yesterdayDate(now=new Date()){return chinaDate(new Date(now.getTime()-86400000));}
@@ -199,7 +199,7 @@ function renderX(){
   const author=route.params.get('author')||'',items=all.filter(p=>!author||p.username.toLowerCase()===author.toLowerCase());
   const accounts=x.accounts||[];
   const rows=items.slice(0,pageLimit).map(p=>`<article class="x-post"><div class="x-post-heading"><a href="${e(safeURL('https://x.com/'+p.username))}" target="_blank" rel="noopener"><strong>${e(p.name)}</strong><span>@${e(p.username)} · ${num(p.followersCount)} 粉丝</span></a><time datetime="${e(p.createdAt)}">${e(time(p.createdAt,true))}</time></div><p class="x-post-text">${e(p.text)}</p><div class="x-metrics"><span>♡ ${num(p.likes)} 点赞</span><span>↻ ${num(p.reposts)} 转发</span><span>◌ ${num(p.replies)} 回复</span><span>引用 ${num(p.quotes)}</span>${p.impressions==null?'':`<span>${num(p.impressions)} 浏览</span>`}</div><div class="x-post-bottom"><span>热度分 ${num(p.score)} ≥ 门槛 ${num(p.threshold)} · 指标采样 ${e(time(p.metricsObservedAt))}<br>粉丝核验 ${e(time(p.followersObservedAt))}</span><a class="text-link" href="${e(safeURL(p.url))}" target="_blank" rel="noopener noreferrer">查看原帖 ↗</a></div></article>`).join('');
-  return heading('X 热帖，小账号里的大信号。','关注粉丝数低于 10 万的指定账号，按原帖发布时间倒序。',`<button class="quiet-button" id="refresh-data">↻ 刷新数据</button>`)+`<div class="x-status"><span class="status">${e(states[x.status]||'状态待核对')}</span><span>最近成功：${e(time(x.lastSuccessAt,true))}</span></div><div class="notice">观察范围：指定账号近 ${r.lookbackHours} 小时的公开原创帖；排除回复和转发。粉丝数以采样时为准，未知或达到 ${num(r.maxFollowersExclusive)} 的账号不参与热帖筛选，仍保留在完整关注名单。<br>热度分 = 点赞 + 2×转发 + 回复 + 2×引用；门槛 = max(${r.minScore}, 粉丝数 × ${r.followerScoreRatio*100}%)。指标为采样累计值，不代表增长速度或全网热度。</div>${x.status==='not_configured'?`<section class="x-setup"><h2>${x.followingImport?'关注名单已导入，热帖采集暂未启用':x.watchlist?.length?'候选名单已准备，采集暂未启用':'监测页面已就绪，等待真实数据连接'}</h2><p>中文摘要继续采用免费方案。X 接口预算待定，付费采集保持关闭；接通还需要官方 API 凭证。当前没有实际热帖数据。</p><ol><li>${x.followingImport?'已导入 '+x.followingImport.count+' 个 X 关注账号，合计 '+x.watchlist.length+' 个观察账号。':x.watchlist?.length?'已预选 '+x.watchlist.length+' 个候选账号，可在仓库 <code>x-watchlist.json</code> 调整。':'在仓库 <code>x-watchlist.json</code> 填写关注账号。'}</li><li>把凭证存入 GitHub Actions Secret：<code>X_BEARER_TOKEN</code>。</li><li>确认预算后启用监测，并在 X 控制台设置消费限额。</li></ol><a class="text-link" href="https://github.com/0xAPTX/ai-daily/blob/main/docs/x-setup.md" target="_blank" rel="noopener">查看接入和费用说明 ↗</a></section>`:''}${renderXProfiles(x)}<div class="x-toolbar"><label for="x-author">观察账号</label><select id="x-author"><option value="">全部账号</option>${(x.watchlist||[]).map(n=>`<option value="${e(n)}" ${author===n?'selected':''}>@${e(n)}</option>`).join('')}</select><span class="method-note">${items.length} 条达到门槛的热帖 · 北京时间</span></div>${x.monitoringCapped?'<p class="method-note">完整名单超过 100 个账号，本轮热帖最多核验前 100 个；其余账号仍保留在名单中。</p>':''}${accounts.length?`<div class="x-accounts">${accounts.map(a=>`<span>@${e(a.username)} · ${a.followersCount==null?'粉丝数待核验':num(a.followersCount)+' 粉丝'} · ${a.eligible?'纳入观察':'未纳入'}</span>`).join('')}</div>`:''}${rows||`<div class="empty"><strong>${x.status==='not_configured'?'接通后，这里会出现热帖时间线。':'本次没有达到门槛的热帖。'}</strong>${x.status==='not_configured'?'账号、粉丝数、互动指标与原帖链接会一起展示。':'可检查账号状态、采样时间或调整观察账号。'}</div>`}${items.length>pageLimit?'<button class="more-button" id="load-more">继续查看 ↓</button>':''}${x.budget?`<p class="method-note">本月程序保守预估已预留 $${e(x.budget.reservedUsd)} / $${e(x.budget.limitUsd)}，实际费用及硬性限额以 X 控制台为准。</p>`:''}<p class="method-note">页面读取已发布的静态数据，打开网页不会触发 X 付费请求。后台由 GitHub Actions 每小时检查；接口失败会保留窗口内历史并标注状态。</p>`;
+  return heading('X 热帖，小账号里的大信号。','关注粉丝数低于 10 万的指定账号，按原帖发布时间倒序。',`<button class="quiet-button" id="refresh-data">↻ 刷新数据</button>`)+`<div class="x-status"><a class="text-link" href="#/rank">查看 X 涨粉榜 →</a><span class="status">${e(states[x.status]||'状态待核对')}</span><span>最近成功：${e(time(x.lastSuccessAt,true))}</span></div><div class="notice">观察范围：指定账号近 ${r.lookbackHours} 小时的公开原创帖；排除回复和转发。粉丝数以采样时为准，未知或达到 ${num(r.maxFollowersExclusive)} 的账号不参与热帖筛选，仍保留在完整关注名单。<br>热度分 = 点赞 + 2×转发 + 回复 + 2×引用；门槛 = max(${r.minScore}, 粉丝数 × ${r.followerScoreRatio*100}%)。指标为采样累计值，不代表增长速度或全网热度。</div>${x.status==='not_configured'?`<section class="x-setup"><h2>${x.followingImport?'关注名单已导入，热帖采集暂未启用':x.watchlist?.length?'候选名单已准备，采集暂未启用':'监测页面已就绪，等待真实数据连接'}</h2><p>中文摘要继续采用免费方案。X 接口预算待定，付费采集保持关闭；接通还需要官方 API 凭证。当前没有实际热帖数据。</p><ol><li>${x.followingImport?'已导入 '+x.followingImport.count+' 个 X 关注账号，合计 '+x.watchlist.length+' 个观察账号。':x.watchlist?.length?'已预选 '+x.watchlist.length+' 个候选账号，可在仓库 <code>x-watchlist.json</code> 调整。':'在仓库 <code>x-watchlist.json</code> 填写关注账号。'}</li><li>把凭证存入 GitHub Actions Secret：<code>X_BEARER_TOKEN</code>。</li><li>确认预算后启用监测，并在 X 控制台设置消费限额。</li></ol><a class="text-link" href="https://github.com/0xAPTX/ai-daily/blob/main/docs/x-setup.md" target="_blank" rel="noopener">查看接入和费用说明 ↗</a></section>`:''}${renderXProfiles(x)}<div class="x-toolbar"><label for="x-author">观察账号</label><select id="x-author"><option value="">全部账号</option>${(x.watchlist||[]).map(n=>`<option value="${e(n)}" ${author===n?'selected':''}>@${e(n)}</option>`).join('')}</select><span class="method-note">${items.length} 条达到门槛的热帖 · 北京时间</span></div>${x.monitoringCapped?'<p class="method-note">完整名单超过 100 个账号，本轮热帖最多核验前 100 个；其余账号仍保留在名单中。</p>':''}${accounts.length?`<div class="x-accounts">${accounts.map(a=>`<span>@${e(a.username)} · ${a.followersCount==null?'粉丝数待核验':num(a.followersCount)+' 粉丝'} · ${a.eligible?'纳入观察':'未纳入'}</span>`).join('')}</div>`:''}${rows||`<div class="empty"><strong>${x.status==='not_configured'?'接通后，这里会出现热帖时间线。':'本次没有达到门槛的热帖。'}</strong>${x.status==='not_configured'?'账号、粉丝数、互动指标与原帖链接会一起展示。':'可检查账号状态、采样时间或调整观察账号。'}</div>`}${items.length>pageLimit?'<button class="more-button" id="load-more">继续查看 ↓</button>':''}${x.budget?`<p class="method-note">本月程序保守预估已预留 $${e(x.budget.reservedUsd)} / $${e(x.budget.limitUsd)}，实际费用及硬性限额以 X 控制台为准。</p>`:''}<p class="method-note">页面读取已发布的静态数据，打开网页不会触发 X 付费请求。后台由 GitHub Actions 每小时检查；接口失败会保留窗口内历史并标注状态。</p>`;
 }
 function renderArticle(){
   const id=route.parts[2],a=records.get(id)||saved[id];if(!a)return heading('内容暂时找不到。','这条资讯可能已超出留档期限。')+empty('可以回到资讯流继续阅读。','已收藏的文章快照会保存在当前浏览器。');
@@ -219,6 +219,7 @@ function updateShell(){
   $('#saved-count').textContent=Object.keys(saved).length;
   document.querySelectorAll('[data-nav]').forEach(a=>{const active=a.dataset.nav===route.name;a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
   document.querySelectorAll('[data-mobile]').forEach(a=>a.classList.toggle('active',a.dataset.mobile===route.name));
+  if(route.name==='rank'){$('#live-status').textContent='中文 X 创作者 · 涨粉榜每日更新';return;}
   if(route.name==='stocks'){$('#live-status').textContent='股票价格 · 四个市场 · 延迟快照';return;}
   if(route.name==='tools'){$('#live-status').textContent='APTX 工具箱 · 打开即用 · 支持手机';return;}
   if(!data){$('#live-status').textContent='汇率观察 · 欧洲央行参考汇率 · 每半小时检查';return;}
@@ -229,6 +230,15 @@ async function renderRoute({keepScroll=false}={}){
   route=getRoute();
   const version=++routeVersion;updateShell();
   try{
+    if(route.name==='rank'){
+      document.title='中文 X 涨粉榜 · 知新';
+      $('#main').innerHTML='<div class="loading" role="status">正在读取涨粉榜…</div>';
+      const snapshot=await GrowthRank.load();
+      if(version!==routeVersion)return;
+      GrowthRank.mount($('#main'),snapshot,route.params);
+      if(!keepScroll)window.scrollTo({top:0,behavior:'instant'});
+      return;
+    }
     if(route.name==='stocks'){
       document.title='股票价格 · 知新';
       if(!StockPrices.ready())$('#main').innerHTML='<div class="loading" role="status">正在读取股票报价…</div>';
@@ -273,7 +283,7 @@ async function renderRoute({keepScroll=false}={}){
     if(!keepScroll)window.scrollTo({top:0,behavior:'instant'});
   }catch{
     if(version!==routeVersion)return;
-    $('#main').innerHTML=route.name==='stocks'?StockPrices.render(route.params):route.name==='fx'?FX.render(route.params):heading('这份资讯暂时无法加载。','请检查网络后重试。')+'<button class="more-button" id="retry-route">重新读取</button>';
+    $('#main').innerHTML=route.name==='stocks'?StockPrices.render(route.params):route.name==='fx'?FX.render(route.params):heading('页面暂时无法加载。','请检查网络后重试。')+'<button class="more-button" id="retry-route">重新读取</button>';
   }
 }
 async function fetchNewsData(){

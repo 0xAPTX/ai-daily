@@ -16,6 +16,7 @@ from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 from collect import parse_date, write_json
+from collect_rank import refresh as refresh_rank
 
 ROOT = Path(__file__).resolve().parents[1]
 POST_COST = Decimal("0.005")
@@ -169,6 +170,7 @@ def collect(config, previous, ledger, token, now, api=request_api, root=ROOT):
 
 
 def main():
+    refresh_rank()  # Independent public data, including when paid X monitoring is disabled.
     config = json.loads((ROOT / "x-watchlist.json").read_text())
     path = ROOT / "site/data/x-feed.json"
     budget_path = ROOT / "site/data/x-budget.json"
