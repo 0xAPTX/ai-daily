@@ -217,11 +217,11 @@ async function ensureArchive(date){
 function updateShell(){
   SiteRoutes.normalizeLinks();
   $('#saved-count').textContent=Object.keys(saved).length;
-  document.querySelectorAll('[data-nav]').forEach(a=>{const active=a.dataset.nav===route.name;a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
-  document.querySelectorAll('[data-mobile]').forEach(a=>a.classList.toggle('active',a.dataset.mobile===route.name));
+  document.querySelectorAll('[data-nav],[data-mobile]').forEach(a=>{const active=(a.dataset.nav||a.dataset.mobile)===route.name;a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
   if(route.name==='rank'){$('#live-status').textContent='中文 X 创作者 · 涨粉榜每日更新';return;}
   if(route.name==='stocks'){$('#live-status').textContent='股票价格 · 四个市场 · 延迟快照';return;}
   if(route.name==='tools'){$('#live-status').textContent='APTX 工具箱 · 打开即用 · 支持手机';return;}
+  if(route.name==='radar'){$('#live-status').textContent='企业 AI 雷达 · 正在读取话题';return;}
   if(!data){$('#live-status').textContent='汇率观察 · 欧洲央行参考汇率 · 每半小时检查';return;}
   const healthy=data.stats.healthySources,quiet=data.stats.quietSources,failed=data.sources.length-healthy-quiet;
   $('#live-status').textContent=`${healthy} 个来源读取有内容${failed?' · '+failed+' 个本次未成功':''} · 最近采集 ${time(data.lastSuccessfulAt||data.generatedAt)}`;
@@ -230,6 +230,16 @@ async function renderRoute({keepScroll=false}={}){
   route=getRoute();
   const version=++routeVersion;updateShell();
   try{
+    if(route.name==='radar'){
+      document.title='企业 AI 雷达 · 知新';
+      $('#main').innerHTML='<div class="loading" role="status">正在读取雷达话题…</div>';
+      const snapshot=await EnterpriseRadar.load();
+      if(version!==routeVersion)return;
+      EnterpriseRadar.mount($('#main'),snapshot,route.params);
+      $('#live-status').textContent=snapshot.demo?'演示快照 · 模拟话题':`最近扫描 ${time(snapshot.updatedAt)} · 北京时间`;
+      if(!keepScroll)window.scrollTo({top:0,behavior:'instant'});
+      return;
+    }
     if(route.name==='rank'){
       document.title='中文 X 涨粉榜 · 知新';
       $('#main').innerHTML='<div class="loading" role="status">正在读取涨粉榜…</div>';
@@ -283,6 +293,7 @@ async function renderRoute({keepScroll=false}={}){
     if(!keepScroll)window.scrollTo({top:0,behavior:'instant'});
   }catch{
     if(version!==routeVersion)return;
+    if(route.name==='radar')$('#live-status').textContent='企业 AI 雷达 · 暂时无法读取';
     $('#main').innerHTML=route.name==='stocks'?StockPrices.render(route.params):route.name==='fx'?FX.render(route.params):heading('页面暂时无法加载。','请检查网络后重试。')+'<button class="more-button" id="retry-route">重新读取</button>';
   }
 }

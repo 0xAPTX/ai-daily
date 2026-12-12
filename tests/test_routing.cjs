@@ -35,9 +35,19 @@ test('GitHub Pages keeps existing hash links and real static entrypoints exist',
   const {routes}=boot('https://0xaptx.github.io/ai-daily/#/news?topic=ai');
   assert.equal(routes.href('fx'),'#/fx');
   assert.equal(routes.current().params.get('topic'),'ai');
-  for(const name of ['fx','news','tools','article','daily','rank','sources']){
+  for(const name of ['fx','news','tools','article','daily','rank','radar','sources']){
     const html=fs.readFileSync('site/'+name+'/index.html','utf8');
     assert.match(html,/base.href="\.\.\/"/);
     assert.match(html,/routing.js\?v=/);
   }
+});
+test('the radar tab supports old topic links and direct GitHub Pages entrypoints',()=>{
+  const custom=boot('https://aptx.dev/radar/#topic=example');
+  assert.equal(custom.routes.current().name,'radar');
+  assert.equal(custom.routes.current().params.get('topic'),'example');
+  assert.equal(custom.routes.href('radar',{topic:'example'}),'/radar/?topic=example');
+  const github=boot('https://0xaptx.github.io/ai-daily/radar/');
+  assert.equal(github.routes.current().name,'radar');
+  github.routes.go(github.routes.href('tools'));
+  assert.equal(github.routes.current().name,'tools');
 });

@@ -1,6 +1,6 @@
 'use strict';
 const SiteRoutes = (() => {
-  const names = ['news','fx','stocks','tools','daily','hot','x','rank','sources','saved','about','article'];
+  const names = ['news','fx','stocks','tools','daily','hot','radar','x','rank','sources','saved','about','article'];
   const clean = ['aptx.dev','www.aptx.dev','localhost','127.0.0.1'].includes(location.hostname);
   let changed = () => {};
   function href(path='', params={}) {
@@ -15,10 +15,12 @@ const SiteRoutes = (() => {
   }
   function current() {
     const legacy=location.hash.startsWith('#/');
-    const value=legacy?location.hash.slice(1):clean?location.pathname.replace(/^\/newsHub\/?/,'/'):'/';
+    const radarEntry=/\/radar(?:\/index\.html|\/)?$/.test(location.pathname);
+    const value=legacy?location.hash.slice(1):clean?location.pathname.replace(/^\/newsHub\/?/,'/').replace(/\/index\.html$/,'/'):radarEntry?'/radar/':'/';
     const [path,query]=value.split('?');
     const parts=path.split('/').filter(Boolean);
-    const params=new URLSearchParams(legacy?query||'':clean?location.search:'');
+    const params=new URLSearchParams(legacy?query||'':clean||radarEntry?location.search:'');
+    if(parts[0]==='radar'&&location.hash.startsWith('#topic=')&&!params.has('topic'))params.set('topic',new URLSearchParams(location.hash.slice(1)).get('topic'));
     if(clean&&!legacy&&parts[0]==='article'){parts.push(params.get('date')||'',params.get('id')||'');}
     return {name:parts[0]||'home',parts,params};
   }
