@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+  "checkedAt": "2026-12-24T03:55:55.481051+00:00",
   "markets": [
     {
       "id": "cn",
@@ -14,13 +14,13 @@
           "name": "贵州茅台",
           "url": "https://finance.yahoo.com/quote/600519.SS/",
           "currency": "CNY",
-          "price": 1525.92,
+          "price": 1524.42,
           "previousClose": 1535.84,
-          "change": -9.919999999999845,
-          "changePercent": -0.6459006146473545,
-          "quotedAt": "2026-12-24T03:28:25+00:00",
+          "change": -11.419999999999845,
+          "changePercent": -0.7435670382331394,
+          "quotedAt": "2026-12-24T03:29:55+00:00",
           "exchange": "SHH",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -29,13 +29,13 @@
           "name": "宁德时代",
           "url": "https://finance.yahoo.com/quote/300750.SZ/",
           "currency": "CNY",
-          "price": 207.31,
+          "price": 207.24,
           "previousClose": 209.72,
-          "change": -2.4099999999999966,
-          "changePercent": -1.1491512492847633,
-          "quotedAt": "2026-12-24T03:28:25+00:00",
+          "change": -2.4799999999999898,
+          "changePercent": -1.1825290864009075,
+          "quotedAt": "2026-12-24T03:40:31+00:00",
           "exchange": "SHZ",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -44,13 +44,13 @@
           "name": "比亚迪",
           "url": "https://finance.yahoo.com/quote/002594.SZ/",
           "currency": "CNY",
-          "price": 74.85,
+          "price": 74.81,
           "previousClose": 74.95,
-          "change": -0.10000000000000853,
-          "changePercent": -0.13342228152102287,
-          "quotedAt": "2026-12-24T03:28:24+00:00",
+          "change": -0.14000000000000057,
+          "changePercent": -0.1867911941294209,
+          "quotedAt": "2026-12-24T03:40:45+00:00",
           "exchange": "SHZ",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -59,13 +59,13 @@
           "name": "中国平安",
           "url": "https://finance.yahoo.com/quote/601318.SS/",
           "currency": "CNY",
-          "price": 54.46,
+          "price": 54.42,
           "previousClose": 54.9,
-          "change": -0.4399999999999977,
-          "changePercent": -0.8014571948998128,
-          "quotedAt": "2026-12-24T03:28:25+00:00",
+          "change": -0.4799999999999969,
+          "changePercent": -0.8743169398907069,
+          "quotedAt": "2026-12-24T03:29:55+00:00",
           "exchange": "SHH",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -78,9 +78,9 @@
           "previousClose": 12.1,
           "change": -0.009999999999999787,
           "changePercent": -0.08264462809917106,
-          "quotedAt": "2026-12-24T03:28:24+00:00",
+          "quotedAt": "2026-12-24T03:40:03+00:00",
           "exchange": "SHZ",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -89,13 +89,13 @@
           "name": "招商银行",
           "url": "https://finance.yahoo.com/quote/600036.SS/",
           "currency": "CNY",
-          "price": 43.64,
+          "price": 43.63,
           "previousClose": 43.92,
-          "change": -0.28000000000000114,
-          "changePercent": -0.6375227686703178,
-          "quotedAt": "2026-12-24T03:28:27+00:00",
+          "change": -0.28999999999999915,
+          "changePercent": -0.6602914389799652,
+          "quotedAt": "2026-12-24T03:30:00+00:00",
           "exchange": "SHH",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -104,13 +104,13 @@
           "name": "工商银行",
           "url": "https://finance.yahoo.com/quote/601398.SS/",
           "currency": "CNY",
-          "price": 8.82,
+          "price": 8.84,
           "previousClose": 8.81,
-          "change": 0.009999999999999787,
-          "changePercent": 0.11350737797957144,
-          "quotedAt": "2026-12-24T03:28:25+00:00",
+          "change": 0.02999999999999936,
+          "changePercent": 0.34052213393869213,
+          "quotedAt": "2026-12-24T03:30:01+00:00",
           "exchange": "SHH",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -119,13 +119,13 @@
           "name": "建设银行",
           "url": "https://finance.yahoo.com/quote/601939.SS/",
           "currency": "CNY",
-          "price": 11.63,
+          "price": 11.64,
           "previousClose": 11.71,
-          "change": -0.08000000000000007,
-          "changePercent": -0.6831767719897575,
-          "quotedAt": "2026-12-24T03:28:25+00:00",
+          "change": -0.07000000000000028,
+          "changePercent": -0.5977796754910392,
+          "quotedAt": "2026-12-24T03:30:01+00:00",
           "exchange": "SHH",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -138,9 +138,9 @@
           "previousClose": 6.88,
           "change": -0.040000000000000036,
           "changePercent": -0.5813953488372103,
-          "quotedAt": "2026-12-24T03:28:25+00:00",
+          "quotedAt": "2026-12-24T03:30:01+00:00",
           "exchange": "SHH",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -153,9 +153,9 @@
           "previousClose": 7.51,
           "change": -0.009999999999999787,
           "changePercent": -0.13315579227696217,
-          "quotedAt": "2026-12-24T03:28:24+00:00",
+          "quotedAt": "2026-12-24T03:30:00+00:00",
           "exchange": "SHH",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -164,13 +164,13 @@
           "name": "中国移动",
           "url": "https://finance.yahoo.com/quote/600941.SS/",
           "currency": "CNY",
-          "price": 104.48,
+          "price": 104.4,
           "previousClose": 105.63,
-          "change": -1.1499999999999915,
-          "changePercent": -1.0887058600776212,
-          "quotedAt": "2026-12-24T03:28:25+00:00",
+          "change": -1.2299999999999898,
+          "changePercent": -1.1644419199091094,
+          "quotedAt": "2026-12-24T03:30:01+00:00",
           "exchange": "SHH",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -183,9 +183,9 @@
           "previousClose": 30.83,
           "change": -0.259999999999998,
           "changePercent": -0.8433344145312938,
-          "quotedAt": "2026-12-24T03:28:24+00:00",
+          "quotedAt": "2026-12-24T03:29:57+00:00",
           "exchange": "SHH",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -194,13 +194,13 @@
           "name": "长江电力",
           "url": "https://finance.yahoo.com/quote/600900.SS/",
           "currency": "CNY",
-          "price": 30.87,
+          "price": 30.85,
           "previousClose": 30.72,
-          "change": 0.15000000000000213,
-          "changePercent": 0.48828125,
-          "quotedAt": "2026-12-24T03:28:25+00:00",
+          "change": 0.13000000000000256,
+          "changePercent": 0.42317708333334814,
+          "quotedAt": "2026-12-24T03:29:58+00:00",
           "exchange": "SHH",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -209,13 +209,13 @@
           "name": "中国神华",
           "url": "https://finance.yahoo.com/quote/601088.SS/",
           "currency": "CNY",
-          "price": 51.51,
+          "price": 51.49,
           "previousClose": 51.97,
-          "change": -0.46000000000000085,
-          "changePercent": -0.8851260342505274,
-          "quotedAt": "2026-12-24T03:28:21+00:00",
+          "change": -0.4799999999999969,
+          "changePercent": -0.9236097748701155,
+          "quotedAt": "2026-12-24T03:29:57+00:00",
           "exchange": "SHH",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -224,13 +224,13 @@
           "name": "美的集团",
           "url": "https://finance.yahoo.com/quote/000333.SZ/",
           "currency": "CNY",
-          "price": 94.68,
+          "price": 94.66,
           "previousClose": 94.68,
-          "change": 0.0,
-          "changePercent": 0.0,
-          "quotedAt": "2026-12-24T03:28:24+00:00",
+          "change": -0.020000000000010232,
+          "changePercent": -0.021123785382348714,
+          "quotedAt": "2026-12-24T03:40:39+00:00",
           "exchange": "SHZ",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -239,13 +239,13 @@
           "name": "格力电器",
           "url": "https://finance.yahoo.com/quote/000651.SZ/",
           "currency": "CNY",
-          "price": 39.14,
+          "price": 39.13,
           "previousClose": 39.5,
-          "change": -0.35999999999999943,
-          "changePercent": -0.9113924050632938,
-          "quotedAt": "2026-12-24T03:28:24+00:00",
+          "change": -0.36999999999999744,
+          "changePercent": -0.9367088607594831,
+          "quotedAt": "2026-12-24T03:40:39+00:00",
           "exchange": "SHZ",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -254,13 +254,13 @@
           "name": "五粮液",
           "url": "https://finance.yahoo.com/quote/000858.SZ/",
           "currency": "CNY",
-          "price": 76.0,
+          "price": 75.95,
           "previousClose": 76.35,
-          "change": -0.3499999999999943,
-          "changePercent": -0.4584151931892544,
-          "quotedAt": "2026-12-24T03:28:24+00:00",
+          "change": -0.3999999999999915,
+          "changePercent": -0.5239030779305764,
+          "quotedAt": "2026-12-24T03:40:36+00:00",
           "exchange": "SHZ",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -269,13 +269,13 @@
           "name": "海天味业",
           "url": "https://finance.yahoo.com/quote/603288.SS/",
           "currency": "CNY",
-          "price": 35.29,
+          "price": 35.27,
           "previousClose": 35.66,
-          "change": -0.36999999999999744,
-          "changePercent": -1.0375771172181691,
-          "quotedAt": "2026-12-24T03:28:15+00:00",
+          "change": -0.38999999999999346,
+          "changePercent": -1.0936623667975098,
+          "quotedAt": "2026-12-24T03:29:54+00:00",
           "exchange": "SHH",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -284,13 +284,13 @@
           "name": "立讯精密",
           "url": "https://finance.yahoo.com/quote/002475.SZ/",
           "currency": "CNY",
-          "price": 49.09,
+          "price": 49.03,
           "previousClose": 47.15,
-          "change": 1.9400000000000048,
-          "changePercent": 4.114528101802772,
-          "quotedAt": "2026-12-24T03:28:24+00:00",
+          "change": 1.8800000000000026,
+          "changePercent": 3.987274655355244,
+          "quotedAt": "2026-12-24T03:40:03+00:00",
           "exchange": "SHZ",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -299,13 +299,13 @@
           "name": "中芯国际",
           "url": "https://finance.yahoo.com/quote/688981.SS/",
           "currency": "CNY",
-          "price": 111.85,
+          "price": 111.84,
           "previousClose": 111.6,
-          "change": 0.25,
-          "changePercent": 0.22401433691756623,
-          "quotedAt": "2026-12-24T03:28:24+00:00",
+          "change": 0.2400000000000091,
+          "changePercent": 0.21505376344086446,
+          "quotedAt": "2026-12-24T03:30:00+00:00",
           "exchange": "SHH",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         }
       ]
@@ -322,13 +322,13 @@
           "name": "腾讯控股",
           "url": "https://finance.yahoo.com/quote/0700.HK/",
           "currency": "HKD",
-          "price": 356.6,
+          "price": 357.2,
           "previousClose": 360.6,
-          "change": -4.0,
-          "changePercent": -1.1092623405435376,
-          "quotedAt": "2026-12-24T03:28:26+00:00",
+          "change": -3.400000000000034,
+          "changePercent": -0.942872989462018,
+          "quotedAt": "2026-12-24T03:40:54+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -341,9 +341,9 @@
           "previousClose": 83.85,
           "change": -0.5499999999999972,
           "changePercent": -0.6559332140727459,
-          "quotedAt": "2026-12-24T03:28:22+00:00",
+          "quotedAt": "2026-12-24T03:40:52+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -352,13 +352,13 @@
           "name": "美团",
           "url": "https://finance.yahoo.com/quote/3690.HK/",
           "currency": "HKD",
-          "price": 71.0,
+          "price": 71.1,
           "previousClose": 70.95,
-          "change": 0.04999999999999716,
-          "changePercent": 0.0704721634954053,
-          "quotedAt": "2026-12-24T03:28:26+00:00",
+          "change": 0.14999999999999147,
+          "changePercent": 0.21141649048623812,
+          "quotedAt": "2026-12-24T03:40:54+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -367,13 +367,13 @@
           "name": "小米集团",
           "url": "https://finance.yahoo.com/quote/1810.HK/",
           "currency": "HKD",
-          "price": 25.22,
+          "price": 25.18,
           "previousClose": 24.7,
-          "change": 0.5199999999999996,
-          "changePercent": 2.1052631578947434,
-          "quotedAt": "2026-12-24T03:28:26+00:00",
+          "change": 0.4800000000000004,
+          "changePercent": 1.9433198380566896,
+          "quotedAt": "2026-12-24T03:40:51+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -386,9 +386,9 @@
           "previousClose": 123.0,
           "change": 0.5,
           "changePercent": 0.40650406504065817,
-          "quotedAt": "2026-12-24T03:28:00+00:00",
+          "quotedAt": "2026-12-24T03:40:51+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -397,13 +397,13 @@
           "name": "京东集团",
           "url": "https://finance.yahoo.com/quote/9618.HK/",
           "currency": "HKD",
-          "price": 107.0,
+          "price": 106.4,
           "previousClose": 107.0,
-          "change": 0.0,
-          "changePercent": 0.0,
-          "quotedAt": "2026-12-24T03:28:26+00:00",
+          "change": -0.5999999999999943,
+          "changePercent": -0.5607476635513975,
+          "quotedAt": "2026-12-24T03:40:52+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -416,9 +416,9 @@
           "previousClose": 176.0,
           "change": -0.8000000000000114,
           "changePercent": -0.454545454545463,
-          "quotedAt": "2026-12-24T03:28:05+00:00",
+          "quotedAt": "2026-12-24T03:40:41+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -427,13 +427,13 @@
           "name": "百度集团",
           "url": "https://finance.yahoo.com/quote/9888.HK/",
           "currency": "HKD",
-          "price": 61.7,
+          "price": 61.75,
           "previousClose": 62.55,
-          "change": -0.8499999999999943,
-          "changePercent": -1.3589128697042319,
-          "quotedAt": "2026-12-24T03:28:20+00:00",
+          "change": -0.7999999999999972,
+          "changePercent": -1.2789768185451633,
+          "quotedAt": "2026-12-24T03:40:51+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -442,13 +442,13 @@
           "name": "哔哩哔哩",
           "url": "https://finance.yahoo.com/quote/9626.HK/",
           "currency": "HKD",
-          "price": 101.4,
+          "price": 101.2,
           "previousClose": 102.7,
-          "change": -1.2999999999999972,
-          "changePercent": -1.2658227848101222,
-          "quotedAt": "2026-12-24T03:28:22+00:00",
+          "change": -1.5,
+          "changePercent": -1.4605647517039966,
+          "quotedAt": "2026-12-24T03:40:55+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -457,13 +457,13 @@
           "name": "中芯国际",
           "url": "https://finance.yahoo.com/quote/0981.HK/",
           "currency": "HKD",
-          "price": 43.9,
+          "price": 43.84,
           "previousClose": 44.48,
-          "change": -0.5799999999999983,
-          "changePercent": -1.3039568345323715,
-          "quotedAt": "2026-12-24T03:28:26+00:00",
+          "change": -0.6399999999999935,
+          "changePercent": -1.4388489208632893,
+          "quotedAt": "2026-12-24T03:40:55+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -472,13 +472,13 @@
           "name": "快手",
           "url": "https://finance.yahoo.com/quote/1024.HK/",
           "currency": "HKD",
-          "price": 23.26,
+          "price": 23.16,
           "previousClose": 22.76,
-          "change": 0.5,
-          "changePercent": 2.196836555360271,
-          "quotedAt": "2026-12-24T03:28:21+00:00",
+          "change": 0.3999999999999986,
+          "changePercent": 1.7574692442882123,
+          "quotedAt": "2026-12-24T03:40:55+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -487,13 +487,13 @@
           "name": "比亚迪股份",
           "url": "https://finance.yahoo.com/quote/1211.HK/",
           "currency": "HKD",
-          "price": 56.65,
+          "price": 56.7,
           "previousClose": 56.55,
-          "change": 0.10000000000000142,
-          "changePercent": 0.17683465959328348,
-          "quotedAt": "2026-12-24T03:28:22+00:00",
+          "change": 0.15000000000000568,
+          "changePercent": 0.2652519893899363,
+          "quotedAt": "2026-12-24T03:40:52+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -502,13 +502,13 @@
           "name": "药明生物",
           "url": "https://finance.yahoo.com/quote/2269.HK/",
           "currency": "HKD",
-          "price": 52.05,
+          "price": 52.35,
           "previousClose": 50.65,
-          "change": 1.3999999999999986,
-          "changePercent": 2.764067127344516,
-          "quotedAt": "2026-12-24T03:28:21+00:00",
+          "change": 1.7000000000000028,
+          "changePercent": 3.3563672260612076,
+          "quotedAt": "2026-12-24T03:40:54+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -517,13 +517,13 @@
           "name": "友邦保险",
           "url": "https://finance.yahoo.com/quote/1299.HK/",
           "currency": "HKD",
-          "price": 72.95,
+          "price": 73.05,
           "previousClose": 73.05,
-          "change": -0.09999999999999432,
-          "changePercent": -0.1368925393565923,
-          "quotedAt": "2026-12-24T03:28:18+00:00",
+          "change": 0.0,
+          "changePercent": 0.0,
+          "quotedAt": "2026-12-24T03:40:54+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -532,13 +532,13 @@
           "name": "香港交易所",
           "url": "https://finance.yahoo.com/quote/0388.HK/",
           "currency": "HKD",
-          "price": 358.2,
+          "price": 358.0,
           "previousClose": 357.8,
-          "change": 0.39999999999997726,
-          "changePercent": 0.11179429849077493,
-          "quotedAt": "2026-12-24T03:28:25+00:00",
+          "change": 0.19999999999998863,
+          "changePercent": 0.05589714924538747,
+          "quotedAt": "2026-12-24T03:40:34+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -547,13 +547,13 @@
           "name": "中国移动",
           "url": "https://finance.yahoo.com/quote/0941.HK/",
           "currency": "HKD",
-          "price": 78.9,
+          "price": 79.05,
           "previousClose": 79.3,
-          "change": -0.3999999999999915,
-          "changePercent": -0.5044136191677095,
-          "quotedAt": "2026-12-24T03:28:09+00:00",
+          "change": -0.25,
+          "changePercent": -0.31525851197982124,
+          "quotedAt": "2026-12-24T03:40:50+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -562,13 +562,13 @@
           "name": "中国海洋石油",
           "url": "https://finance.yahoo.com/quote/0883.HK/",
           "currency": "HKD",
-          "price": 21.84,
+          "price": 21.8,
           "previousClose": 22.06,
-          "change": -0.21999999999999886,
-          "changePercent": -0.9972801450589208,
-          "quotedAt": "2026-12-24T03:28:24+00:00",
+          "change": -0.259999999999998,
+          "changePercent": -1.1786038077969074,
+          "quotedAt": "2026-12-24T03:40:55+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -577,13 +577,13 @@
           "name": "建设银行",
           "url": "https://finance.yahoo.com/quote/0939.HK/",
           "currency": "HKD",
-          "price": 10.4,
+          "price": 10.42,
           "previousClose": 10.35,
-          "change": 0.05000000000000071,
-          "changePercent": 0.48309178743961567,
-          "quotedAt": "2026-12-24T03:28:24+00:00",
+          "change": 0.07000000000000028,
+          "changePercent": 0.6763285024154575,
+          "quotedAt": "2026-12-24T03:40:51+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -592,13 +592,13 @@
           "name": "中国平安",
           "url": "https://finance.yahoo.com/quote/2318.HK/",
           "currency": "HKD",
-          "price": 51.05,
+          "price": 51.15,
           "previousClose": 50.85,
-          "change": 0.19999999999999574,
-          "changePercent": 0.3933136676499416,
-          "quotedAt": "2026-12-24T03:28:12+00:00",
+          "change": 0.29999999999999716,
+          "changePercent": 0.5899705014749124,
+          "quotedAt": "2026-12-24T03:40:50+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -607,13 +607,13 @@
           "name": "理想汽车",
           "url": "https://finance.yahoo.com/quote/2015.HK/",
           "currency": "HKD",
-          "price": 48.76,
+          "price": 48.7,
           "previousClose": 48.28,
-          "change": 0.4799999999999969,
-          "changePercent": 0.9942004971002394,
-          "quotedAt": "2026-12-24T03:28:23+00:00",
+          "change": 0.4200000000000017,
+          "changePercent": 0.869925434962715,
+          "quotedAt": "2026-12-24T03:40:51+00:00",
           "exchange": "HKG",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         }
       ]
@@ -636,7 +636,7 @@
           "changePercent": 0.2605844117819167,
           "quotedAt": "2026-12-23T21:00:01+00:00",
           "exchange": "NMS",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -651,7 +651,7 @@
           "changePercent": 0.28327994595889194,
           "quotedAt": "2026-12-23T21:00:01+00:00",
           "exchange": "NMS",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -666,7 +666,7 @@
           "changePercent": 4.357815163418066,
           "quotedAt": "2026-12-23T21:00:00+00:00",
           "exchange": "NMS",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -681,7 +681,7 @@
           "changePercent": 0.15027672909870837,
           "quotedAt": "2026-12-23T21:00:01+00:00",
           "exchange": "NMS",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -696,7 +696,7 @@
           "changePercent": -0.17246136865342043,
           "quotedAt": "2026-12-23T21:00:00+00:00",
           "exchange": "NMS",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -711,7 +711,7 @@
           "changePercent": -0.2486202939730009,
           "quotedAt": "2026-12-23T21:00:01+00:00",
           "exchange": "NMS",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -726,7 +726,7 @@
           "changePercent": 0.47429620563035346,
           "quotedAt": "2026-12-23T21:00:00+00:00",
           "exchange": "NMS",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -741,7 +741,7 @@
           "changePercent": 2.518711630645032,
           "quotedAt": "2026-12-23T21:00:01+00:00",
           "exchange": "NMS",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -756,7 +756,7 @@
           "changePercent": 2.7536380932791538,
           "quotedAt": "2026-12-23T21:00:01+00:00",
           "exchange": "NMS",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -771,7 +771,7 @@
           "changePercent": -0.20328646450957777,
           "quotedAt": "2026-12-23T21:04:04+00:00",
           "exchange": "NYQ",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -786,7 +786,7 @@
           "changePercent": 0.7951828056123933,
           "quotedAt": "2026-12-23T21:00:02+00:00",
           "exchange": "NYQ",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -801,7 +801,7 @@
           "changePercent": 2.452531645569622,
           "quotedAt": "2026-12-23T21:00:00+00:00",
           "exchange": "NMS",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -816,7 +816,7 @@
           "changePercent": -0.4031278838214525,
           "quotedAt": "2026-12-23T21:00:00+00:00",
           "exchange": "NMS",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -831,7 +831,7 @@
           "changePercent": -0.5753442368608086,
           "quotedAt": "2026-12-23T21:00:02+00:00",
           "exchange": "NYQ",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -846,7 +846,7 @@
           "changePercent": 1.010935601458085,
           "quotedAt": "2026-12-23T21:00:00+00:00",
           "exchange": "NMS",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -861,7 +861,7 @@
           "changePercent": 1.9869878670652374,
           "quotedAt": "2026-12-23T21:00:01+00:00",
           "exchange": "NMS",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -876,7 +876,7 @@
           "changePercent": 1.483404413128131,
           "quotedAt": "2026-12-23T21:00:00+00:00",
           "exchange": "NMS",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -891,7 +891,7 @@
           "changePercent": 0.4845528455284631,
           "quotedAt": "2026-12-23T21:00:02+00:00",
           "exchange": "NYQ",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -906,7 +906,7 @@
           "changePercent": 0.4649890590809447,
           "quotedAt": "2026-12-23T21:00:02+00:00",
           "exchange": "NYQ",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -921,7 +921,7 @@
           "changePercent": 0.3334960143159149,
           "quotedAt": "2026-12-23T21:00:00+00:00",
           "exchange": "NMS",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         }
       ]
@@ -938,13 +938,13 @@
           "name": "三星电子",
           "url": "https://finance.yahoo.com/quote/005930.KS/",
           "currency": "KRW",
-          "price": 183600.0,
+          "price": 183400.0,
           "previousClose": 180800.0,
-          "change": 2800.0,
-          "changePercent": 1.5486725663716783,
-          "quotedAt": "2026-12-24T03:23:28+00:00",
+          "change": 2600.0,
+          "changePercent": 1.4380530973451267,
+          "quotedAt": "2026-12-24T03:35:56+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -953,13 +953,13 @@
           "name": "SK海力士",
           "url": "https://finance.yahoo.com/quote/000660.KS/",
           "currency": "KRW",
-          "price": 1179000.0,
+          "price": 1178000.0,
           "previousClose": 1177000.0,
-          "change": 2000.0,
-          "changePercent": 0.1699235344095218,
-          "quotedAt": "2026-12-24T03:23:27+00:00",
+          "change": 1000.0,
+          "changePercent": 0.0849617672047609,
+          "quotedAt": "2026-12-24T03:35:55+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -968,13 +968,13 @@
           "name": "现代汽车",
           "url": "https://finance.yahoo.com/quote/005380.KS/",
           "currency": "KRW",
-          "price": 327750.0,
+          "price": 325500.0,
           "previousClose": 316500.0,
-          "change": 11250.0,
-          "changePercent": 3.5545023696682554,
-          "quotedAt": "2026-12-24T03:23:27+00:00",
+          "change": 9000.0,
+          "changePercent": 2.8436018957346043,
+          "quotedAt": "2026-12-24T03:35:56+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -983,13 +983,13 @@
           "name": "NAVER",
           "url": "https://finance.yahoo.com/quote/035420.KS/",
           "currency": "KRW",
-          "price": 159500.0,
+          "price": 159100.0,
           "previousClose": 156800.0,
-          "change": 2700.0,
-          "changePercent": 1.7219387755102122,
-          "quotedAt": "2026-12-24T03:23:14+00:00",
+          "change": 2300.0,
+          "changePercent": 1.466836734693877,
+          "quotedAt": "2026-12-24T03:35:53+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -1002,9 +1002,9 @@
           "previousClose": 349500.0,
           "change": -7000.0,
           "changePercent": -2.002861230329045,
-          "quotedAt": "2026-12-24T03:23:27+00:00",
+          "quotedAt": "2026-12-24T03:35:56+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -1013,13 +1013,13 @@
           "name": "起亚",
           "url": "https://finance.yahoo.com/quote/000270.KS/",
           "currency": "KRW",
-          "price": 113100.0,
+          "price": 112600.0,
           "previousClose": 109900.0,
-          "change": 3200.0,
-          "changePercent": 2.91173794358508,
-          "quotedAt": "2026-12-24T03:23:27+00:00",
+          "change": 2700.0,
+          "changePercent": 2.456778889899902,
+          "quotedAt": "2026-12-24T03:35:55+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -1028,13 +1028,13 @@
           "name": "现代摩比斯",
           "url": "https://finance.yahoo.com/quote/012330.KS/",
           "currency": "KRW",
-          "price": 461000.0,
+          "price": 460000.0,
           "previousClose": 444500.0,
-          "change": 16500.0,
-          "changePercent": 3.712035995500562,
-          "quotedAt": "2026-12-24T03:23:27+00:00",
+          "change": 15500.0,
+          "changePercent": 3.4870641169853833,
+          "quotedAt": "2026-12-24T03:35:56+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -1043,13 +1043,13 @@
           "name": "KB金融",
           "url": "https://finance.yahoo.com/quote/105560.KS/",
           "currency": "KRW",
-          "price": 144200.0,
+          "price": 144100.0,
           "previousClose": 142700.0,
-          "change": 1500.0,
-          "changePercent": 1.0511562718990897,
-          "quotedAt": "2026-12-24T03:23:21+00:00",
+          "change": 1400.0,
+          "changePercent": 0.9810791871058155,
+          "quotedAt": "2026-12-24T03:35:54+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -1062,9 +1062,9 @@
           "previousClose": 85700.0,
           "change": 800.0,
           "changePercent": 0.9334889148191472,
-          "quotedAt": "2026-12-24T03:23:20+00:00",
+          "quotedAt": "2026-12-24T03:35:54+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -1077,9 +1077,9 @@
           "previousClose": 279000.0,
           "change": 500.0,
           "changePercent": 0.17921146953405742,
-          "quotedAt": "2026-12-24T03:23:22+00:00",
+          "quotedAt": "2026-12-24T03:35:32+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -1088,13 +1088,13 @@
           "name": "三星生物制剂",
           "url": "https://finance.yahoo.com/quote/207940.KS/",
           "currency": "KRW",
-          "price": 1429000.0,
+          "price": 1430000.0,
           "previousClose": 1440000.0,
-          "change": -11000.0,
-          "changePercent": -0.7638888888888862,
-          "quotedAt": "2026-12-24T03:23:21+00:00",
+          "change": -10000.0,
+          "changePercent": -0.694444444444442,
+          "quotedAt": "2026-12-24T03:35:44+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -1103,13 +1103,13 @@
           "name": "赛尔群",
           "url": "https://finance.yahoo.com/quote/068270.KS/",
           "currency": "KRW",
-          "price": 213000.0,
+          "price": 213500.0,
           "previousClose": 216000.0,
-          "change": -3000.0,
-          "changePercent": -1.388888888888884,
-          "quotedAt": "2026-12-24T03:23:24+00:00",
+          "change": -2500.0,
+          "changePercent": -1.157407407407407,
+          "quotedAt": "2026-12-24T03:35:51+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -1118,13 +1118,13 @@
           "name": "三星SDI",
           "url": "https://finance.yahoo.com/quote/006400.KS/",
           "currency": "KRW",
-          "price": 431000.0,
+          "price": 430000.0,
           "previousClose": 431500.0,
-          "change": -500.0,
-          "changePercent": -0.11587485515642815,
-          "quotedAt": "2026-12-24T03:23:24+00:00",
+          "change": -1500.0,
+          "changePercent": -0.34762456546929554,
+          "quotedAt": "2026-12-24T03:35:54+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -1137,9 +1137,9 @@
           "previousClose": 265000.0,
           "change": 0.0,
           "changePercent": 0.0,
-          "quotedAt": "2026-12-24T03:23:04+00:00",
+          "quotedAt": "2026-12-24T03:35:53+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -1148,13 +1148,13 @@
           "name": "韩华航空航天",
           "url": "https://finance.yahoo.com/quote/012450.KS/",
           "currency": "KRW",
-          "price": 741000.0,
+          "price": 742000.0,
           "previousClose": 742000.0,
-          "change": -1000.0,
-          "changePercent": -0.13477088948786742,
-          "quotedAt": "2026-12-24T03:23:26+00:00",
+          "change": 0.0,
+          "changePercent": 0.0,
+          "quotedAt": "2026-12-24T03:35:55+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -1163,13 +1163,13 @@
           "name": "斗山能源",
           "url": "https://finance.yahoo.com/quote/034020.KS/",
           "currency": "KRW",
-          "price": 54900.0,
+          "price": 54600.0,
           "previousClose": 55900.0,
-          "change": -1000.0,
-          "changePercent": -1.7889087656529523,
-          "quotedAt": "2026-12-24T03:23:27+00:00",
+          "change": -1300.0,
+          "changePercent": -2.3255813953488413,
+          "quotedAt": "2026-12-24T03:35:56+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -1182,9 +1182,9 @@
           "previousClose": 24050.0,
           "change": -250.0,
           "changePercent": -1.039501039501034,
-          "quotedAt": "2026-12-24T03:23:27+00:00",
+          "quotedAt": "2026-12-24T03:35:52+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -1193,13 +1193,13 @@
           "name": "Kakao",
           "url": "https://finance.yahoo.com/quote/035720.KS/",
           "currency": "KRW",
-          "price": 31225.0,
+          "price": 31100.0,
           "previousClose": 30700.0,
-          "change": 525.0,
-          "changePercent": 1.7100977198696965,
-          "quotedAt": "2026-12-24T03:23:26+00:00",
+          "change": 400.0,
+          "changePercent": 1.3029315960912058,
+          "quotedAt": "2026-12-24T03:35:52+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -1208,13 +1208,13 @@
           "name": "韩国电信",
           "url": "https://finance.yahoo.com/quote/030200.KS/",
           "currency": "KRW",
-          "price": 48050.0,
+          "price": 47950.0,
           "previousClose": 47300.0,
-          "change": 750.0,
-          "changePercent": 1.5856236786469413,
-          "quotedAt": "2026-12-24T03:23:27+00:00",
+          "change": 650.0,
+          "changePercent": 1.374207188160681,
+          "quotedAt": "2026-12-24T03:35:54+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         },
         {
@@ -1227,9 +1227,9 @@
           "previousClose": 112800.0,
           "change": 1600.0,
           "changePercent": 1.4184397163120588,
-          "quotedAt": "2026-12-24T03:23:23+00:00",
+          "quotedAt": "2026-12-24T03:35:56+00:00",
           "exchange": "KSC",
-          "checkedAt": "2026-12-24T03:43:27.196206+00:00",
+          "checkedAt": "2026-12-24T03:55:55.481051+00:00",
           "status": "ok"
         }
       ]
