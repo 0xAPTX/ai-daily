@@ -2,7 +2,7 @@
 
 import argparse
 import base64
-from datetime import datetime, time, timedelta, timezone
+from datetime import date, datetime, time, timedelta, timezone
 from decimal import Decimal, InvalidOperation
 import hmac
 import json
@@ -44,16 +44,67 @@ def load_symbols(configured):
     return symbols
 
 
-def session_at(timestamp):
+def fetch_calendar(start, end, credentials):
+    query = urlencode({'start': start.isoformat(), 'end': end.isoformat(), 'date_type': 'TRADING'})
+    # Paper and live Alpaca keys are distinct. This is a read-only endpoint;
+    # try the second host only if the first rejects the existing credentials.
+    for host in ('paper-api.alpaca.markets', 'api.alpaca.markets'):
+        request = Request(f'https://{host}/v2/calendar?{query}', headers=credentials)
+        try:
+            with urlopen(request, timeout=20) as response:
+                payload = json.load(response)
+            if not isinstance(payload, list):
+                raise ValueError('Expected calendar rows')
+            days = {}
+            for row in payload:
+                day = date.fromisoformat(row['date'])
+                opens = time.fromisoformat(row['open'])
+                closes = time.fromisoformat(row['close'])
+                if not start <= day <= end or day in days or not time(4) <= opens < closes <= time(20):
+                    raise ValueError('Invalid calendar hours')
+                # Use Alpaca's specific session end on early-close days.
+                # Without it, don't assume the usual 20:00 cutoff.
+                if closes < time(16):
+                    session_close = row.get('session_close')
+                    extended_close = closes
+                    if session_close:
+                        official_close = time.fromisoformat(session_close)
+                        if not closes <= official_close <= time(20):
+                            raise ValueError('Invalid extended session close')
+                        extended_close = official_close
+                else:
+                    extended_close = time(20)
+                days[day] = (opens, closes, extended_close)
+            return days
+        except HTTPError as error:
+            if error.code not in (401, 403):
+                raise RuntimeError(f'Alpaca market calendar returned HTTP {error.code}') from None
+        except (URLError, TimeoutError):
+            raise RuntimeError('Alpaca market calendar is unavailable') from None
+        except (KeyError, TypeError, ValueError):
+            raise RuntimeError('Alpaca returned an invalid market calendar') from None
+    raise RuntimeError('Alpaca rejected credentials for the market calendar (paper and live)')
+
+
+def session_at(timestamp, market_days):
     eastern = timestamp.astimezone(NEW_YORK)
+    day = eastern.date()
     clock = eastern.time()
-    if clock < time(4) or clock >= time(20):
+    if clock >= time(20):
+        # Alpaca overnight belongs to the following trading date, not the
+        # next open date. E.g. Thursday night is closed if Friday is a holiday.
+        return 'overnight' if day + timedelta(days=1) in market_days else 'closed'
+    hours = market_days.get(day)
+    if hours is None:
+        return 'closed'
+    if clock < time(4):
         return 'overnight'
-    if clock < time(9, 30):
+    opens, closes, extended_close = hours
+    if clock < opens:
         return 'pre'
-    if clock < time(16):
+    if clock < closes:
         return 'regular'
-    return 'post'
+    return 'post' if clock < extended_close else 'closed'
 
 
 def fetch_trades(symbols, feed, credentials):
@@ -71,7 +122,7 @@ def fetch_trades(symbols, feed, credentials):
         raise RuntimeError(f'Alpaca is unavailable for feed {feed}') from None
 
 
-def quote_rows(now, trades, symbols):
+def quote_rows(now, trades, symbols, market_days):
     for symbol in symbols:
         name = STOCK_NAMES.get(symbol)
         label = f'{symbol} {name}' if name else symbol
@@ -92,22 +143,22 @@ def quote_rows(now, trades, symbols):
             yield label, None, '成交数据异常'
             continue
 
-        session = SESSION_LABELS[session_at(timestamp)]
+        session = SESSION_LABELS.get(session_at(timestamp, market_days), '时段未确认')
         observed = timestamp.astimezone(BEIJING).strftime('%m-%d %H:%M:%S')
         stale = ' · 超过 30 分钟未更新' if now - timestamp > timedelta(minutes=30) else ''
         yield label, f'${price:,.2f}', f'{session} · {observed}{stale}'
 
 
-def build_report(now, trades, symbols, feed):
+def build_report(now, trades, symbols, feed, market_days):
     rows = [
         ' · '.join(part for part in (label, price, detail) if part is not None)
-        for label, price, detail in quote_rows(now, trades, symbols)
+        for label, price, detail in quote_rows(now, trades, symbols, market_days)
     ]
     checked_at = now.astimezone(BEIJING).strftime('%m-%d %H:%M')
     return '\n'.join([f'美股行情｜{checked_at} 北京时间', *rows, FEED_LABELS[feed]])
 
 
-def build_card(now, trades, symbols, feed):
+def build_card(now, trades, symbols, feed, market_days):
     checked_at = now.astimezone(BEIJING).strftime('%m-%d %H:%M')
     table = {
         'tag': 'table',
@@ -121,7 +172,7 @@ def build_card(now, trades, symbols, feed):
         ],
         'rows': [
             {'stock': label, 'price': f'**{price}**' if price else '—', 'detail': detail}
-            for label, price, detail in quote_rows(now, trades, symbols)
+            for label, price, detail in quote_rows(now, trades, symbols, market_days)
         ],
     }
     return {
@@ -180,7 +231,20 @@ def main():
     args = parser.parse_args()
     symbols = load_symbols(os.getenv('STOCK_SYMBOLS'))
     now = datetime.now(timezone.utc)
-    if session_at(now) == 'overnight':
+    credentials = {
+        'APCA-API-KEY-ID': os.getenv('APCA_API_KEY_ID'),
+        'APCA-API-SECRET-KEY': os.getenv('APCA_API_SECRET_KEY'),
+    }
+    if not all(credentials.values()):
+        raise ValueError('Configure APCA_API_KEY_ID and APCA_API_SECRET_KEY')
+
+    today = now.astimezone(NEW_YORK).date()
+    market_days = fetch_calendar(today - timedelta(days=7), today + timedelta(days=2), credentials)
+    session = session_at(now, market_days)
+    if session == 'closed':
+        print('US equity session is closed; skipping quote fetch and Feishu push.')
+        return
+    if session == 'overnight':
         feed = os.getenv('ALPACA_OVERNIGHT_FEED') or 'overnight'
         if feed not in ('overnight', 'boats'):
             raise ValueError('ALPACA_OVERNIGHT_FEED must be overnight or boats')
@@ -189,21 +253,14 @@ def main():
         if feed not in ('delayed_sip', 'sip'):
             raise ValueError('ALPACA_DAY_FEED must be delayed_sip or sip')
 
-    credentials = {
-        'APCA-API-KEY-ID': os.getenv('APCA_API_KEY_ID'),
-        'APCA-API-SECRET-KEY': os.getenv('APCA_API_SECRET_KEY'),
-    }
-    if not all(credentials.values()):
-        raise ValueError('Configure APCA_API_KEY_ID and APCA_API_SECRET_KEY')
-
     trades = fetch_trades(symbols, feed, credentials)
     checked_at = datetime.now(timezone.utc)
     if args.send:
-        card = build_card(checked_at, trades, symbols, feed)
+        card = build_card(checked_at, trades, symbols, feed, market_days)
         send_to_feishu(card, os.getenv('FEISHU_STOCK_WEBHOOK'), os.getenv('FEISHU_BOT_SIGNING_SECRET'))
         print(f'Feishu accepted a card for {len(symbols)} symbols')
     else:
-        print(build_report(checked_at, trades, symbols, feed))
+        print(build_report(checked_at, trades, symbols, feed, market_days))
 
 
 if __name__ == '__main__':
