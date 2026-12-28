@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "status": "ok",
-  "asOf": "2026-12-24",
-  "previousDate": "2026-12-23",
+  "asOf": "2026-12-28",
+  "previousDate": "2026-12-24",
   "base": "EUR",
-  "checkedAt": "2026-12-28T12:32:46+00:00",
-  "lastSuccessfulAt": "2026-12-28T12:32:46+00:00",
+  "checkedAt": "2026-12-28T17:52:05+00:00",
+  "lastSuccessfulAt": "2026-12-28T17:52:05+00:00",
   "source": {
     "name": "欧洲央行 ECB",
     "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
@@ -74,46 +74,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-09-28",
-      "rates": {
-        "EUR": 1.0,
-        "USD": 1.1378,
-        "JPY": 178.5,
-        "GBP": 0.85785,
-        "CHF": 0.9464,
-        "AUD": 1.6199,
-        "CAD": 1.6118,
-        "CNY": 7.6352,
-        "HKD": 8.9258,
-        "INR": 109.2095,
-        "KRW": 1545.05,
-        "MYR": 4.6456,
-        "NZD": 2.0071,
-        "SGD": 1.4538,
-        "THB": 38.196
-      }
-    },
-    {
-      "date": "2026-09-29",
-      "rates": {
-        "EUR": 1.0,
-        "USD": 1.1355,
-        "JPY": 178.41,
-        "GBP": 0.85718,
-        "CHF": 0.9461,
-        "AUD": 1.6211,
-        "CAD": 1.6101,
-        "CNY": 7.6117,
-        "HKD": 8.9091,
-        "INR": 108.991,
-        "KRW": 1536.74,
-        "MYR": 4.634,
-        "NZD": 2.0076,
-        "SGD": 1.4504,
-        "THB": 38.056
-      }
-    },
     {
       "date": "2026-09-30",
       "rates": {
@@ -1353,11 +1313,31 @@
         "SGD": 1.3894,
         "THB": 36.267
       }
+    },
+    {
+      "date": "2026-12-28",
+      "rates": {
+        "EUR": 1.0,
+        "USD": 1.0677,
+        "JPY": 173.58,
+        "GBP": 0.83538,
+        "CHF": 0.9237,
+        "AUD": 1.6424,
+        "CAD": 1.5321,
+        "CNY": 7.1355,
+        "HKD": 8.3699,
+        "INR": 99.8255,
+        "KRW": 1430.08,
+        "MYR": 4.4496,
+        "NZD": 1.9853,
+        "SGD": 1.3892,
+        "THB": 36.345
+      }
     }
   ],
   "longHistory": {
     "status": "ok",
     "startDate": "2016-01-04",
-    "asOf": "2026-12-24"
+    "asOf": "2026-12-28"
   }
 }
