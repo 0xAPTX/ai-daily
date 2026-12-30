@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "status": "ok",
-  "asOf": "2026-12-29",
-  "previousDate": "2026-12-28",
+  "asOf": "2026-12-30",
+  "previousDate": "2026-12-29",
   "base": "EUR",
-  "checkedAt": "2026-12-30T09:56:48+00:00",
-  "lastSuccessfulAt": "2026-12-30T09:56:48+00:00",
+  "checkedAt": "2026-12-30T15:13:25+00:00",
+  "lastSuccessfulAt": "2026-12-30T15:13:25+00:00",
   "source": {
     "name": "欧洲央行 ECB",
     "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
@@ -74,26 +74,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-10-01",
-      "rates": {
-        "EUR": 1.0,
-        "USD": 1.1298,
-        "JPY": 178.49,
-        "GBP": 0.85373,
-        "CHF": 0.9437,
-        "AUD": 1.6255,
-        "CAD": 1.6095,
-        "CNY": 7.5748,
-        "HKD": 8.8658,
-        "INR": 108.832,
-        "KRW": 1537.96,
-        "MYR": 4.6147,
-        "NZD": 2.0121,
-        "SGD": 1.446,
-        "THB": 38.023
-      }
-    },
     {
       "date": "2026-10-02",
       "rates": {
@@ -1333,11 +1313,31 @@
         "SGD": 1.3864,
         "THB": 36.224
       }
+    },
+    {
+      "date": "2026-12-30",
+      "rates": {
+        "EUR": 1.0,
+        "USD": 1.0597,
+        "JPY": 172.23,
+        "GBP": 0.83448,
+        "CHF": 0.921,
+        "AUD": 1.637,
+        "CAD": 1.5303,
+        "CNY": 7.0598,
+        "HKD": 8.3097,
+        "INR": 99.2725,
+        "KRW": 1413.0,
+        "MYR": 4.4163,
+        "NZD": 1.9809,
+        "SGD": 1.38,
+        "THB": 36.035
+      }
     }
   ],
   "longHistory": {
     "status": "ok",
     "startDate": "2016-01-04",
-    "asOf": "2026-12-29"
+    "asOf": "2026-12-30"
   }
 }
